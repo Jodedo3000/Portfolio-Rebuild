@@ -146,6 +146,13 @@ export function ProjectsSection() {
                   <p className="text-sm text-muted-foreground leading-relaxed" data-testid="text-dialog-description">
                     {selectedProject.description}
                   </p>
+                  {selectedProject.link && (
+                    <a href={selectedProject.link} target="_blank" rel="noopener noreferrer" data-testid="link-project-website">
+                      <Button size="sm" variant="default">
+                        Visit Project
+                      </Button>
+                    </a>
+                  )}
                 </div>
               </ScrollArea>
             </DialogContent>

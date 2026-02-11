@@ -143,6 +143,15 @@ export const categoryLabels: Record<string, string> = {
 
 export const projects: Project[] = [
   {
+    id: "0job1",
+    title: "0job1 - Value-First Job Applications",
+    description: "0job1.com turns a job application into a full, value-first package, not just a CV. It automates company research and generates: briefing memo, fit score, future-focused case study ideas, tailored CV/cover letter, video pitch support, and outreach message. Core user outcome: faster, higher-quality, more differentiated applications with concrete artifacts recruiters can review. Key learnings: reliability beats one big model call\u2014splitting outputs into smaller model calls prevents malformed responses. Prompt scope matters: sending only essential context improves quality and reduces latency. UX must reflect async reality: clear loading states prevent trust erosion. Deterministic post-processing is essential for fit scoring. Model quality depends on input hygiene. Users need manual override to stay in control.",
+    image: "/images/0job1-app.png",
+    category: "job-search",
+    tags: ["React", "Firebase", "Gemini", "Anthropic", "Perplexity", "Stripe", "TypeScript"],
+    link: "https://0job1.com",
+  },
+  {
     id: "shuheit",
     title: "Shuheit - Habit Tracker iPhone App",
     description: "Native iOS application for tracking daily habits with intelligent insights and progress visualization.",
