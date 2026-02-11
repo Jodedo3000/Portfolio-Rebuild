@@ -81,7 +81,7 @@ export function ProjectsSection() {
                 data-testid={`card-project-${project.id}`}
               >
                 <div className="group">
-                  <div className="relative rounded-md overflow-hidden bg-muted aspect-[16/10]">
+                  <div className="relative rounded-md overflow-hidden bg-muted aspect-[16/10] ring-1 ring-border">
                     <img
                       src={project.image}
                       alt={project.title}
