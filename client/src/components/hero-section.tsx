@@ -69,7 +69,7 @@ export function HeroSection() {
           <div className="relative">
             <div className="absolute -inset-4 bg-gradient-to-br from-muted/40 to-accent/40 rounded-full blur-2xl" />
             <Avatar className="w-48 h-48 sm:w-64 sm:h-64 lg:w-72 lg:h-72 border-4 border-background relative">
-              <AvatarImage src="/images/johannes-profile.jpg" alt="Johannes Dommnich" />
+              <AvatarImage src="/images/johannes-profile.jpg" alt="Johannes Dommnich" className="object-cover" />
               <AvatarFallback className="text-4xl">JD</AvatarFallback>
             </Avatar>
           </div>
