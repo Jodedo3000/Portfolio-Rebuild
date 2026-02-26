@@ -159,6 +159,8 @@ export const projects: Project[] = [
     image: "/images/shuheit-habit-tracker.png",
     category: "productivity",
     tags: ["iOS", "Swift", "AI"],
+    link: "https://apps.apple.com/us/app/shuheit/id6751883878",
+    linkLabel: "Visit Product",
   },
   {
     id: "newsletter-summarizer",
