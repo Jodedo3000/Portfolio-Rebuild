@@ -165,7 +165,7 @@ export const projects: Project[] = [
   {
     id: "newsletter-summarizer",
     title: "AI Newsletter Summarizer",
-    description: "Built with Replit Agents and Automations using Gmail connector. Checks Gmail inbox for last 24 hours, summarizes all newsletters, and sends a summary email.",
+    description: "Built with Replit Agents and Automations using Gmail connector. Checks Gmail inbox for last 24 hours, summarizes all newsletters, and sends a summary email. Not publicly available.",
     image: "/images/newsletter-summarizer.png",
     category: "productivity",
     tags: ["Replit", "Gmail", "AI", "Automation"],
@@ -173,7 +173,7 @@ export const projects: Project[] = [
   {
     id: "pomodoro",
     title: "Pomodoro Timer",
-    description: "A simple Pomodoro timer on my Mac desktop with native app functionality.",
+    description: "A simple Pomodoro timer on my Mac desktop with native app functionality. Not publicly available.",
     image: "/images/pomodoro-timer.png",
     category: "productivity",
     tags: ["macOS", "Desktop App"],
@@ -185,6 +185,7 @@ export const projects: Project[] = [
     image: "/images/decision-compass.png",
     category: "productivity",
     tags: ["GPT", "Decision Making", "AI"],
+    link: "https://chatgpt.com/g/g-691602a6db50819192c56667497de0d4-decision-compass-gpt",
   },
   {
     id: "snipnook",
@@ -193,6 +194,7 @@ export const projects: Project[] = [
     image: "/images/snipnook-bookmarks.png",
     category: "productivity",
     tags: ["Chrome Extension", "Replit"],
+    link: "https://chromewebstore.google.com/detail/snipnook-bookmark-manager/alfphgaboipomehlbkhcmimhlhjebmff?utm_source=item-share-cb",
   },
   {
     id: "pm-hub",
@@ -211,6 +213,7 @@ export const projects: Project[] = [
     image: "/images/apptrack-crm.png",
     category: "job-search",
     tags: ["CRM", "Replit", "Full-Stack"],
+    link: "https://job-track-johannesdommnic.replit.app/",
   },
   {
     id: "product-sense",
@@ -219,6 +222,7 @@ export const projects: Project[] = [
     image: "/images/product-sense-canvas.png",
     category: "job-search",
     tags: ["Interview Prep", "Canvas", "PM"],
+    link: "https://snazzy-dragon-1a0e28.netlify.app/",
   },
   {
     id: "behavioral-gpt",
@@ -227,6 +231,7 @@ export const projects: Project[] = [
     image: "/images/behavioral-interview-gpt.png",
     category: "job-search",
     tags: ["GPT", "STAR Framework", "Interview"],
+    link: "https://chatgpt.com/g/g-6849a4bb237c81919253adb88f2550cf-answers-for-behavioural-interview-questions",
   },
   {
     id: "cv-customizer",
@@ -235,6 +240,7 @@ export const projects: Project[] = [
     image: "/images/cv-customizer.png",
     category: "job-search",
     tags: ["Claude", "Google Cloud", "AI"],
+    link: "https://cvtailor-328667633168.us-central1.run.app/",
   },
   {
     id: "act-chatbot",
@@ -243,11 +249,12 @@ export const projects: Project[] = [
     image: "/images/act-chatbot-rag.png",
     category: "mental-wellbeing",
     tags: ["RAG", "n8n", "Pinecone", "GPT-4"],
+    link: "https://robottoka-talker.lovable.app/",
   },
   {
     id: "calmeno",
     title: "Calmeno - Deep Breathing App",
-    description: "Self guided deep breathing application with personalized breathing exercises and mindfulness features.",
+    description: "Self guided deep breathing application with personalized breathing exercises and mindfulness features. Not publicly available.",
     image: "/images/calmeno-breathing.jpeg",
     category: "mental-wellbeing",
     tags: ["Wellness", "Mobile"],
@@ -259,11 +266,12 @@ export const projects: Project[] = [
     image: "/images/mindfulness-coach.png",
     category: "mental-wellbeing",
     tags: ["ElevenLabs", "Voice AI", "Wellness"],
+    link: "https://cerulean-sunshine-3126f0.netlify.app/",
   },
   {
     id: "tokyo-flashcards",
     title: "Tokyo Subway Kanji Flashcards",
-    description: "Flashcards memorization app for all Tokyo Metro Stations and lines names in their Kanji writing.",
+    description: "Flashcards memorization app for all Tokyo Metro Stations and lines names in their Kanji writing. Not publicly available.",
     image: "/images/tokyo-subway-flashcards.png",
     category: "fun-games",
     tags: ["Japanese", "Education", "Flashcards"],
@@ -275,6 +283,7 @@ export const projects: Project[] = [
     image: "/images/japan-travel-blog.png",
     category: "fun-games",
     tags: ["Travel", "Blog", "Photography"],
+    link: "https://traveljournal-b437d.web.app/#two-days-before-departure",
   },
   {
     id: "neon-pong",
@@ -283,6 +292,7 @@ export const projects: Project[] = [
     image: "/images/neon-pong.png",
     category: "fun-games",
     tags: ["Game", "Replit", "Arcade"],
+    link: "https://retro-pong--johannesdommnic.replit.app/",
   },
   {
     id: "fluffy-chess",
@@ -291,11 +301,12 @@ export const projects: Project[] = [
     image: "/images/fluffy-chess.png",
     category: "fun-games",
     tags: ["Game", "Replit", "Chess"],
+    link: "https://fluffy-chess--johannesdommnic.replit.app/",
   },
   {
     id: "voice-cloning",
     title: "Automated Voice Cloning from YouTube",
-    description: "An n8n workflow automation that performs bulk voice cloning by extracting audio from YouTube videos and creating AI voice profiles in ElevenLabs. Integrates with Google Sheets for batch processing.",
+    description: "An n8n workflow automation that performs bulk voice cloning by extracting audio from YouTube videos and creating AI voice profiles in ElevenLabs. Integrates with Google Sheets for batch processing. Not publicly available.",
     image: "/images/voice-cloning-youtube.png",
     category: "fun-games",
     tags: ["n8n", "ElevenLabs", "Automation"],
@@ -303,7 +314,7 @@ export const projects: Project[] = [
   {
     id: "tokyo-stories",
     title: "Tokyo Story Generator",
-    description: "Explore Tokyo by AI-generated interactive stories with links to real locations, restaurants, cafes etc. In the style of various authors.",
+    description: "Explore Tokyo by AI-generated interactive stories with links to real locations, restaurants, cafes etc. In the style of various authors. Not publicly available.",
     image: "/images/tokyo-story-generator.jpg",
     category: "fun-games",
     tags: ["AI", "Stories", "Tokyo"],
@@ -315,5 +326,6 @@ export const projects: Project[] = [
     image: "/images/yuki-patisserie-shop.png",
     category: "ecommerce",
     tags: ["E-Commerce", "Replit", "Full-Stack"],
+    link: "https://londonfrenchpastry.replit.app/",
   },
 ];
