@@ -1,15 +1,3 @@
-const originalWarn = console.warn;
-console.warn = (...args: any[]) => {
-  if (typeof args[0] === "string" && args[0].includes("postcss.parse")) return;
-  originalWarn.apply(console, args);
-};
-
-const originalStderrWrite = process.stderr.write.bind(process.stderr);
-process.stderr.write = (chunk: any, ...rest: any[]) => {
-  if (typeof chunk === "string" && chunk.includes("postcss.parse")) return true;
-  return (originalStderrWrite as any)(chunk, ...rest);
-};
-
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
