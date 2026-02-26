@@ -149,7 +149,7 @@ export function ProjectsSection() {
                   {selectedProject.link && (
                     <a href={selectedProject.link} target="_blank" rel="noopener noreferrer" data-testid="link-project-website">
                       <Button size="sm" variant="default">
-                        Visit Project
+                        {selectedProject.linkLabel || "Visit Project"}
                       </Button>
                     </a>
                   )}

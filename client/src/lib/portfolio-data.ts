@@ -6,6 +6,7 @@ export interface Project {
   category: "productivity" | "product-management" | "job-search" | "mental-wellbeing" | "fun-games" | "ecommerce";
   tags: string[];
   link?: string;
+  linkLabel?: string;
 }
 
 export interface Experience {
@@ -198,6 +199,8 @@ export const projects: Project[] = [
     image: "/images/pm-knowledge-hub.png",
     category: "product-management",
     tags: ["Learning Platform", "PM", "AI"],
+    link: "https://pmknowledgehubv2.web.app/product-mastery",
+    linkLabel: "Visit Product",
   },
   {
     id: "apptrack",
