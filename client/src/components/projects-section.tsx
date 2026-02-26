@@ -147,7 +147,7 @@ export function ProjectsSection() {
                     {selectedProject.description}
                   </p>
                   {selectedProject.link && (
-                    <a href={selectedProject.link} target="_blank" rel="noopener noreferrer" data-testid="link-project-website">
+                    <a href={selectedProject.link} target="_blank" rel="noopener noreferrer" data-testid="link-project-website" className="mt-2 inline-block">
                       <Button size="sm" variant="default">
                         {selectedProject.linkLabel || "Visit Project"}
                       </Button>
