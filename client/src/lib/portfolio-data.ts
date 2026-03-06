@@ -269,6 +269,15 @@ export const projects: Project[] = [
     link: "https://cerulean-sunshine-3126f0.netlify.app/",
   },
   {
+    id: "japanese-vocab",
+    title: "Japanese Vocabulary Trainer",
+    description: "A flashcard-based vocabulary trainer for learning Japanese. Features spaced repetition, audio pronunciation, example sentences, and JLPT level tagging. Covers kanji, hiragana readings, and English translations with a clean study interface.",
+    image: "/images/japanese-vocab-trainer.png",
+    category: "fun-games",
+    tags: ["Japanese", "Education", "Flashcards"],
+    link: "https://japanese-vocab-flash-3912.bolt.host/",
+  },
+  {
     id: "tokyo-flashcards",
     title: "Tokyo Subway Kanji Flashcards",
     description: "Flashcards memorization app for all Tokyo Metro Stations and lines names in their Kanji writing. Not publicly available.",

@@ -76,12 +76,12 @@ export function ProjectsSection() {
               transition={{ duration: 0.35, delay: i * 0.05 }}
             >
               <Card
-                className="overflow-visible cursor-pointer hover-elevate active-elevate-2 border-0 bg-transparent"
+                className="overflow-visible cursor-pointer hover-elevate active-elevate-2 border border-border/60 dark:border-border bg-card rounded-lg shadow-sm"
                 onClick={() => setSelectedProject(project)}
                 data-testid={`card-project-${project.id}`}
               >
                 <div className="group">
-                  <div className="relative rounded-md overflow-hidden bg-muted aspect-[16/10] ring-1 ring-border">
+                  <div className="relative rounded-t-lg overflow-hidden bg-muted aspect-[16/10]">
                     <img
                       src={project.image}
                       alt={project.title}
@@ -102,7 +102,7 @@ export function ProjectsSection() {
                       </div>
                     </div>
                   </div>
-                  <div className="pt-3 pb-1 px-0.5">
+                  <div className="pt-3 pb-3 px-3 border-t border-border/40">
                     <h3 className="font-medium text-sm leading-snug line-clamp-2 transition-colors mb-1" data-testid={`text-project-title-${project.id}`}>
                       {project.title}
                     </h3>
