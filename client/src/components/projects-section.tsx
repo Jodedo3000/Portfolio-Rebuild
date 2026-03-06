@@ -15,6 +15,7 @@ const categories = [
   "job-search",
   "mental-wellbeing",
   "fun-games",
+  "japanese-study",
   "ecommerce",
 ] as const;
 

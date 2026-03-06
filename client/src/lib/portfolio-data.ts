@@ -3,7 +3,7 @@ export interface Project {
   title: string;
   description: string;
   image: string;
-  category: "productivity" | "product-management" | "job-search" | "mental-wellbeing" | "fun-games" | "ecommerce";
+  category: "productivity" | "product-management" | "job-search" | "mental-wellbeing" | "fun-games" | "japanese-study" | "ecommerce";
   tags: string[];
   link?: string;
   linkLabel?: string;
@@ -139,6 +139,7 @@ export const categoryLabels: Record<string, string> = {
   "job-search": "Job Search Catalysts",
   "mental-wellbeing": "Mental Wellbeing",
   "fun-games": "Fun & Games",
+  "japanese-study": "Japanese Study",
   ecommerce: "ECommerce",
 };
 
@@ -273,7 +274,7 @@ export const projects: Project[] = [
     title: "Japanese Vocabulary Trainer",
     description: "A flashcard-based vocabulary trainer for learning Japanese. Features spaced repetition, audio pronunciation, example sentences, and JLPT level tagging. Covers kanji, hiragana readings, and English translations with a clean study interface.",
     image: "/images/japanese-vocab-trainer.png",
-    category: "fun-games",
+    category: "japanese-study",
     tags: ["Japanese", "Education", "Flashcards"],
     link: "https://japanese-vocab-flash-3912.bolt.host/",
   },
@@ -282,7 +283,7 @@ export const projects: Project[] = [
     title: "Tokyo Subway Kanji Flashcards",
     description: "Flashcards memorization app for all Tokyo Metro Stations and lines names in their Kanji writing. Not publicly available.",
     image: "/images/tokyo-subway-flashcards.png",
-    category: "fun-games",
+    category: "japanese-study",
     tags: ["Japanese", "Education", "Flashcards"],
   },
   {
