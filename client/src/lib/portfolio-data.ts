@@ -172,14 +172,6 @@ export const projects: Project[] = [
     tags: ["Replit", "Gmail", "AI", "Automation"],
   },
   {
-    id: "pomodoro",
-    title: "Pomodoro Timer",
-    description: "A simple Pomodoro timer on my Mac desktop with native app functionality. Not publicly available.",
-    image: "/images/pomodoro-timer.png",
-    category: "productivity",
-    tags: ["macOS", "Desktop App"],
-  },
-  {
     id: "decision-compass",
     title: "Decision Compass GPT",
     description: "Decision Compass GPT is a calm, structured guide designed to help you make thoughtful life, career, and strategic decisions. It draws on the WRAP framework from Decisive by Chip Heath and Dan Heath, the mental-model and blind-spot tools from Clear Thinking by Shane Parrish, and principles of values-aligned, intentional decision-making.",
@@ -337,5 +329,13 @@ export const projects: Project[] = [
     category: "ecommerce",
     tags: ["E-Commerce", "Replit", "Full-Stack"],
     link: "https://londonfrenchpastry.replit.app/",
+  },
+  {
+    id: "pomodoro",
+    title: "Pomodoro Timer",
+    description: "A simple Pomodoro timer on my Mac desktop with native app functionality. Not publicly available.",
+    image: "/images/pomodoro-timer.png",
+    category: "productivity",
+    tags: ["macOS", "Desktop App"],
   },
 ];
