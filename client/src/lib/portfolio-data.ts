@@ -200,6 +200,16 @@ export const projects: Project[] = [
     linkLabel: "Visit Product",
   },
   {
+    id: "claude-skills-pm",
+    title: "Claude Skills for PMs",
+    description: "A suite of structured SKILL.md files for Claude Code that give PMs consistent, high-quality AI outputs without writing exhaustive prompts every time. Each skill acts as a specialist briefing — defining the process, structure, and quality bar so Claude delivers complete, expert-level deliverables. The first skill, AI Evals, achieved a 100% pass rate on completeness criteria vs. 67% without the skill. More skills in development: PRD writing, user interview scripts, feature prioritisation, competitive teardowns, and retrospective facilitation.",
+    image: "/images/claude-skills-pm.png",
+    category: "product-management",
+    tags: ["Claude Code", "AI", "Prompt Engineering", "PM Tooling"],
+    link: "https://github.com/Jodedo3000/ClaudeSkillsPM",
+    linkLabel: "View on GitHub",
+  },
+  {
     id: "apptrack",
     title: "AppTrack - Job Application CRM",
     description: "Custom CRM system for tracking job applications with key stats, status flows, notes, job metadata, timeline visualization, and data import/export capabilities.",
