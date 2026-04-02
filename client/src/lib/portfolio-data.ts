@@ -272,6 +272,15 @@ export const projects: Project[] = [
     link: "https://cerulean-sunshine-3126f0.netlify.app/",
   },
   {
+    id: "sakura-sensei",
+    title: "Sakura Sensei — Japanese Voice Tutor",
+    description: "A voice-first Japanese conversation tutor powered by AI. Pick a topic — your day, hobbies, food, weekend plans — and practice speaking Japanese out loud with an animated sensei character. Designed to reduce the friction of real conversation practice: no typing, no text-heavy drills, just speak and get instant feedback. Built on Google Cloud Run with a voice interface.",
+    image: "/images/sakura-sensei.png",
+    category: "japanese-study",
+    tags: ["Voice AI", "Japanese", "Google Cloud", "Conversation"],
+    link: "https://sakura-sensei-japanese-voice-tutor-169208607964.us-west1.run.app/",
+  },
+  {
     id: "japanese-vocab",
     title: "Japanese Vocabulary Trainer",
     description: "A flashcard-based vocabulary trainer for learning Japanese. Features spaced repetition, audio pronunciation, example sentences, and JLPT level tagging. Covers kanji, hiragana readings, and English translations with a clean study interface.",
